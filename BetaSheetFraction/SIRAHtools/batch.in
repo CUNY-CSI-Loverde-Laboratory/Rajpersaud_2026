@@ -1,0 +1,45 @@
+#Format: <Path to system folder> <system name> <rep name>
+#
+## SIRAH Racemic systems (3 replicate)
+<Path to system folder>/kg_eg_SIRAH-DL/run1/	kg_eg_SIRAH-DL run1
+<Path to system folder>/ka_ea_SIRAH-DL/run1/	ka_ea_SIRAH-DL run1
+<Path to system folder>/kl_el_SIRAH-DL/run1/	kl_el_SIRAH-DL run1
+<Path to system folder>/kkg_eeg_SIRAH-DL/run1/	kkg_eGeg_SIRAH-DL run1
+<Path to system folder>/kka_eea_SIRAH-DL/run1/	kka_eea_CSIRAH-DL run1
+<Path to system folder>/kkl_eel_SIRAH-DL/run1/	kkl_eel_SIRAH-DL run1
+#
+<Path to system folder>/kg_eg_SIRAH-DL/run2/	kg_eg_SIRAH-DL run2
+<Path to system folder>/ka_ea_SIRAH-DL/run2/	ka_ea_SIRAH-DL run2
+<Path to system folder>/kl_el_SIRAH-DL/run2/	kl_el_SIRAH-DL run2
+<Path to system folder>/kkg_eeg_SIRAH-DL/run2/	kkg_eGeg_SIRAH-DL run2
+<Path to system folder>/kka_eea_SIRAH-DL/run2/	kka_eea_CSIRAH-DL run2
+<Path to system folder>/kkl_eel_SIRAH-DL/run2/	kkl_eel_SIRAH-DL run2
+#
+<Path to system folder>/kg_eg_SIRAH-DL/run3/	kg_eg_SIRAH-DL run3
+<Path to system folder>/ka_ea_SIRAH-DL/run3/	ka_ea_SIRAH-DL run3
+<Path to system folder>/kl_el_SIRAH-DL/run3/	kl_el_SIRAH-DL run3
+<Path to system folder>/kkg_eeg_SIRAH-DL/run3/	kkg_eGeg_SIRAH-DL run3
+<Path to system folder>/kka_eea_SIRAH-DL/run3/	kka_eea_CSIRAH-DL run3
+<Path to system folder>/kkl_eel_SIRAH-DL/run3/	kkl_eel_SIRAH-DL run3
+#
+## SIRAH Homochiral systems (3 replicates)
+<Path to system folder>/kg_eg_SIRAH-L/run1/	kg_eg_SIRAH-L run1
+<Path to system folder>/ka_ea_SIRAH-L/run1/	ka_ea_SIRAH-L run1
+<Path to system folder>/kl_el_SIRAH-L/run1/	kl_el_SIRAH-L run1
+<Path to system folder>/kkg_eeg_SIRAH-L/run1/	kkg_eGeg_SIRAH-L run1
+<Path to system folder>/kka_eea_SIRAH-L/run1/	kka_eea_CSIRAH-L run1
+<Path to system folder>/kkl_eel_SIRAH-L/run1/	kkl_eel_SIRAH-L run1
+#
+<Path to system folder>/kg_eg_SIRAH-L/run2/	kg_eg_SIRAH-L run2
+<Path to system folder>/ka_ea_SIRAH-L/run2/	ka_ea_SIRAH-L run2
+<Path to system folder>/kl_el_SIRAH-L/run2/	kl_el_SIRAH-L run2
+<Path to system folder>/kkg_eeg_SIRAH-L/run2/	kkg_eGeg_SIRAH-L run2
+<Path to system folder>/kka_eea_SIRAH-L/run2/	kka_eea_CSIRAH-L run2
+<Path to system folder>/kkl_eel_SIRAH-L/run2/	kkl_eel_SIRAH-L run2
+#
+<Path to system folder>/kg_eg_SIRAH-L/run3/	kg_eg_SIRAH-L run3
+<Path to system folder>/ka_ea_SIRAH-L/run3/	ka_ea_SIRAH-L run3
+<Path to system folder>/kl_el_SIRAH-L/run3/	kl_el_SIRAH-L run3
+<Path to system folder>/kkg_eeg_SIRAH-L/run3/	kkg_eGeg_SIRAH-L run3
+<Path to system folder>/kka_eea_SIRAH-L/run3/	kka_eea_CSIRAH-L run3
+<Path to system folder>/kkl_eel_SIRAH-L/run3/	kkl_eel_SIRAH-L run3

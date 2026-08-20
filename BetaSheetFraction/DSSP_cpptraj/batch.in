@@ -1,0 +1,19 @@
+#Format: <Path to system folder> <system name> <rep name>
+#
+## Charmm36m Racemic systems (1 replicate)
+<Path to system folder>/kg_eg_C36m-DL/run/	kg_eg_C36m-DL run1 HN
+<Path to system folder>/ka_ea_C36m-DL/run/	ka_ea_C36m-DL run1 HN
+<Path to system folder>/kl_el_C36m-DL/run/	kl_el_C36m-DL run1 HN
+<Path to system folder>/kkg_eeg_C36m-DL/run/	kkg_eeg_C36m-DL run1 HN
+<Path to system folder>/kka_eea_C36m-DL/run/	kka_eea_C36m-DL run1 HN
+<Path to system folder>/kkl_eel_C36m-DL/run/	kkl_eel_C36m-DL run1 HN
+#
+## Charmm36m Homochiral systems (1 replicate)
+<Path to system folder>/kg_eg_C36m-L/run/	ka_eg_C36m-L run1 HN
+<Path to system folder>/ka_ea_C36m-L/run/	ka_ea_C36m-L run1 HN
+<Path to system folder>/kl_el_C36m-L/run/	kl_el_C36m-L run1 HN
+<Path to system folder>/kkg_eeg_C36m-L/run/	kkg_eeg_C36m-L run1 HN
+<Path to system folder>/kka_eea_C36m-L/run/	kka_eea_C36m-L run1 HN
+<Path to system folder>/kkl_eel_C36m-L/run/	kkl_eGel_C36m-L run1 HN
+#
+
