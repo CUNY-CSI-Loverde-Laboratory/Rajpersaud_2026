@@ -1,0 +1,246 @@
+
+# ***** [ DALA ]
+> CGRES
+  CGNAME   DsA
+  ALLNAME  DALA
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+
+# ***** [ DARG ]
+> CGRES
+  CGNAME   DsR
+  ALLNAME  DARG
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG           => BCG
+  MAP CZ           => BCZ
+  MAP NH1          => BNN1
+  MAP NH2          => BNN2
+
+# ***** [ DASN ]
+> CGRES
+  CGNAME   DsN
+  ALLNAME  DASN
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG           => BCG
+  MAP OD1          => BOD
+  MAP ND2          => BND
+
+# ***** [ DASP ]
+> CGRES
+  CGNAME   DsD
+  ALLNAME  DASP
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG           => BCG
+  MAP OD1          => BOE1 
+  MAP OD2          => BOE2
+
+# ***** [ DASH ] : protonated ASP
+> CGRES
+  CGNAME   DsDh
+  ALLNAME  DASH
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG           => BCG
+  MAP OD1          => BOE1
+  MAP OD2          => BOE2
+
+# ***** [ DCYS ]
+> CGRES
+  CGNAME   DsC
+  ALLNAME  DCYS
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP SG           => BSG
+  MAP HG HSG HG1   => BPG
+
+# ***** [ DCYM ] : Thiolate
+> CGRES
+  CGNAME   DsZ
+  ALLNAME  DCYM  
+  MAP CA           => GD 
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN 
+  MAP SG           => BSG
+
+# ***** [ DCYX ] : Cystine
+> CGRES
+  CGNAME   DsX
+  ALLNAME  DCYX
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP SG           => BSG
+
+# ***** [ DGLN ]
+> CGRES
+  CGNAME   DsQ
+  ALLNAME  DGLN
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CD           => BCD
+  MAP OE1          => BOD
+  MAP NE2          => BND
+
+# ***** [ DGLU ]
+> CGRES
+  CGNAME   DsE
+  ALLNAME  DGLU
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CD           => BCD
+  MAP OE1          => BOE1
+  MAP OE2          => BOE2
+
+# ***** [ DGLH ] : protonated GLU
+> CGRES
+  CGNAME   DsEh
+  ALLNAME  DGLH
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CD           => BCD
+  MAP OE1          => BOE1
+  MAP OE2          => BOE2
+
+# ***** [ DHIE ]/s
+> CGRES
+  CGNAME   DsHe
+  ALLNAME  DHIE DHSE DHIS DHIP DHSP
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG           => BCG
+  MAP ND1          => BND
+  MAP NE2          => BNE
+
+# ***** [ DHID ]
+> CGRES
+  CGNAME   DsHd
+  ALLNAME  DHID DHSD
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG           => BCG
+  MAP ND1          => BND
+  MAP NE2          => BNE
+
+# **** [ DILE ]
+> CGRES
+  CGNAME   DsI
+  ALLNAME  DILE
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG1          => BCG
+
+# ***** [ DLEU ]
+> CGRES
+  CGNAME   DsL
+  ALLNAME  DLEU
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG           => BCG
+
+# ***** [ DLYS ]
+> CGRES
+  CGNAME   DsK
+  ALLNAME  DLYS DLYN
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG           => BCG
+  MAP CE           => BCE
+
+# ***** [ DMET ]
+> CGRES
+  CGNAME   DsM
+  ALLNAME  DMET DMSE
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP SD SE        => BSD
+
+# ***** [ DPHE ]
+> CGRES
+  CGNAME   DsF
+  ALLNAME  DPHE
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG           => BCG
+  MAP CE1          => BCE1
+  MAP CE2          => BCE2
+
+# ***** [ DPRO ]
+> CGRES
+  CGNAME   DsP
+  ALLNAME  DPRO
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG           => BCG
+
+# ***** [ DSER ]
+> CGRES
+  CGNAME   DsS
+  ALLNAME  DSER
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP OG           => BOG
+  MAP HG HG1       => BPG
+
+# ***** [ DTHR ]
+> CGRES
+  CGNAME   DsT
+  ALLNAME  DTHR
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP OG1          => BOG
+  MAP HG1 1HG      => BPG
+
+# ***** [ DTRP ]
+> CGRES
+  CGNAME   DsW
+  ALLNAME  DTRP
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG           => BCG
+  MAP NE1          => BNE
+  MAP CZ2          => BCZ
+  MAP CE3          => BCE
+  MAP HE1          => BPE 
+
+# ***** [ DTYR ]
+> CGRES
+  CGNAME   DsY
+  ALLNAME  DTYR
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CG           => BCG
+  MAP CE1          => BCE1
+  MAP CE2          => BCE2
+
+# ***** [ DVAL ]
+> CGRES
+  CGNAME   DsV
+  ALLNAME  DVAL
+  MAP CA           => GD
+  MAP O OC2 OT1 O1 => GO
+  MAP N            => GN
+  MAP CB           => BCB
